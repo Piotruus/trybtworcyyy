@@ -1,0 +1,20 @@
+name: FirestarTworca
+version: ${project.version}
+main: pl.firestar.tworca.FirestarTworca
+api-version: '1.16'
+author: Firestar
+description: Tryb Tworcy - /trybtworcy
+
+commands:
+  trybtworcy:
+    description: Wlacza lub wylacza tryb tworcy
+    usage: /trybtworcy [on|off|reload]
+    aliases: [tworca]
+
+permissions:
+  firestartworca.use:
+    description: Pozwala uzywac /trybtworcy
+    default: op
+  firestartworca.admin:
+    description: Pozwala przeladowac config (/trybtworcy reload)
+    default: op

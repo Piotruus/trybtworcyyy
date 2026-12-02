@@ -1,0 +1,47 @@
+# ============================================
+#   FirestarTworca - konfiguracja
+#   Kolory: uzywaj &a &c &6 itd.
+# ============================================
+
+prefix: "&6&lTWÓRCA &8» &7"
+
+# Ile % ekwipunku traci twórca, gdy zabije go inny gracz (losowo)
+lose-percent: 50
+
+# Czy gracz zabity przez twórcę zachowuje poziomy (XP)
+keep-exp-when-killed-by-creator: true
+
+visual:
+  bossbar: true
+  bossbar-title: "&6&l⚡ TRYB TWÓRCY &e● &7aktywny"
+  bossbar-color: YELLOW   # PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+  actionbar: true
+  actionbar-text: "&6&l⚡ TRYB TWÓRCY &8| &aZabici nie tracą itemów &8| &cTy tracisz {percent}%"
+  particles: true
+  particle-type: FLAME
+  tablist-prefix: "&6[Twórca] &r"
+
+sounds:
+  enable: ENTITY_PLAYER_LEVELUP
+  disable: BLOCK_NOTE_BLOCK_BASS
+  creator-kill: ENTITY_EXPERIENCE_ORB_PICKUP
+  creator-death: ENTITY_ITEM_BREAK
+
+messages:
+  only-players: "&cTej komendy może użyć tylko gracz."
+  no-permission: "&cNie masz uprawnień do trybu twórcy."
+  enabled: "&aTryb twórcy został &lWŁĄCZONY&a."
+  enabled-info-1: "&8» &7Gracze, których zabijesz, &anie stracą&7 żadnych itemów."
+  enabled-info-2: "&8» &7Jeśli ktoś zabije Ciebie, stracisz &c{percent}%&7 ekwipunku (losowo)."
+  disabled: "&cTryb twórcy został &lWYŁĄCZONY&c."
+  already-on: "&eTryb twórcy jest już włączony."
+  already-off: "&eTryb twórcy jest już wyłączony."
+  reloaded: "&aKonfiguracja została przeładowana."
+  title-on: "&6&lTRYB TWÓRCY"
+  subtitle-on: "&a● WŁĄCZONY"
+  title-off: "&6&lTRYB TWÓRCY"
+  subtitle-off: "&c● WYŁĄCZONY"
+  killer-notify: "&7Zabiłeś &f{victim}&7 w trybie twórcy - &anie stracił żadnych itemów&7."
+  victim-notify: "&f{killer}&7 jest twórcą - &anie straciłeś&7 żadnych itemów."
+  creator-lost: "&cZostałeś zabity przez &f{killer}&c i straciłeś &f{count}&c przedmiotów (&f{percent}%&c ekwipunku)."
+  creator-lost-nothing: "&7Zostałeś zabity przez &f{killer}&7, ale nie miałeś nic do stracenia."
